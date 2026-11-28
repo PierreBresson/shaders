@@ -335,32 +335,3 @@ export const emberSwirl = paintStreaks({
   seed: 5,
   grain: 0.03,
 })
-
-/** Teal sky with ochre clouds dragged diagonally, embossed like thick paint. */
-export const gildedTide = paintStreaks({
-  id: 'gilded-tide',
-  name: 'Gilded Tide',
-  description: 'Diagonal strokes of deep teal and ochre gold with an embossed, crinkled paint surface.',
-  palette: [
-    [0, '#0d3a48'],
-    [0.25, '#17657e'],
-    [0.42, '#2b8399'],
-    [0.55, '#4f9a96'],
-    [0.7, '#9a8a3a'],
-    [0.85, '#c98a24'],
-    [1, '#e0a838'],
-  ],
-  angle: -25,
-  density: 2,
-  stretch: 3.5,
-  contrast: 1.9,
-  tone: 0.03,
-  curl: 0.25,
-  curlSize: 0.8,
-  detail: 0.6,
-  bias: { angle: 70, amount: 0.4, x: 0.5, y: 0.5 },
-  bristles: { amount: 0.35, density: 40, stretch: 10, softness: 0.8 },
-  relief: { texture: 0.15, size: 0.006, paint: 0.1, light: -120 },
-  seed: 3,
-  grain: 0.02,
-})

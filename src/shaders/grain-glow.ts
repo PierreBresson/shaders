@@ -330,3 +330,31 @@ export const violetDusk = grainGlow({
   grain: 0.11,
   grainSize: 1,
 })
+
+/** Golden light at the top sinking through a dark umber band into pale sand. */
+export const amberDusk = grainGlow({
+  id: 'amber-dusk',
+  name: 'Amber Dusk',
+  description: 'Golden amber light from one corner sinking through a deep umber band into pale sand.',
+  background: '#dcc89c',
+  // rings around a glow far off the top-right corner, so the bands only gently curve
+  palette: [
+    [0.34, '#efc460'],
+    [0.48, '#e0a246'],
+    [0.6, '#8e4c24'],
+    [0.7, '#36281e'],
+    [0.77, '#4a4232'],
+    [0.85, '#857a58'],
+    [0.93, '#bfad82'],
+    [1, '#dcc89e'],
+  ],
+  focal: { x: 1.2, y: -0.6, scaleX: 3.67, scaleY: 3.67 },
+  linear: { mix: 0, angle: 90 },
+  blob: { amount: 0, x: 0.5, y: 0.5, rx: 0.6, ry: 0.6, softness: 0.2, rotation: 0 },
+  warp: 0.08,
+  warpSize: 0.9,
+  smear: { amount: 0, length: 0.2, angle: 180, bands: 30 },
+  seed: 3,
+  grain: 0.01,
+  grainSize: 1,
+})
