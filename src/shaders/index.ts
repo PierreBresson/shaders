@@ -3,8 +3,10 @@ import { analogPrint } from './analog-print'
 import { midnightAura } from './aura-presets'
 import { filmScan } from './film-scan'
 import { glassLogo } from './glass-logo'
+import { prismOrb, solarHaze, violetDusk } from './grain-glow'
 import { amberBeam, emberRays, horizonFlare } from './light-presets'
 import { bokeh, frostedGlass, motionPan } from './photo-blur'
+import { emberSwirl, gildedTide, sageBrush } from './paint-streaks'
 import { fernRipple } from './ripple-streaks'
 import { silkFolds } from './silk-folds'
 import { silkSmoke } from './silk-smoke'
@@ -30,6 +32,12 @@ export const shaders: ShaderDef[] = [
   midnightAura,
   mossDrape,
   fernRipple,
+  sageBrush,
+  emberSwirl,
+  gildedTide,
+  prismOrb,
+  solarHaze,
+  violetDusk,
   // Logo (upload a logo)
   glassLogo,
 ]
